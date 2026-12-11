@@ -1,0 +1,55 @@
+import { USER_ROLE } from '@/domain/enums/user-role'
+import type { User } from '@/domain/entities/user'
+
+export const USERS_SEED: User[] = [
+  {
+    id: 'user-admin-001',
+    firstName: 'Alejandro',
+    lastName: 'Méndez',
+    email: 'admin@salesflow.demo',
+    role: USER_ROLE.ADMIN,
+    isActive: true,
+    createdAt: '2026-01-01T08:00:00.000Z',
+    updatedAt: '2026-01-01T08:00:00.000Z',
+  },
+  {
+    id: 'user-manager-001',
+    firstName: 'Valeria',
+    lastName: 'Castillo',
+    email: 'gerencia@salesflow.demo',
+    role: USER_ROLE.MANAGER,
+    isActive: true,
+    createdAt: '2026-01-01T08:00:00.000Z',
+    updatedAt: '2026-01-01T08:00:00.000Z',
+  },
+  {
+    id: 'user-sales-001',
+    firstName: 'Daniel',
+    lastName: 'Morales',
+    email: 'daniel@salesflow.demo',
+    role: USER_ROLE.SALES,
+    isActive: true,
+    createdAt: '2026-01-01T08:00:00.000Z',
+    updatedAt: '2026-01-01T08:00:00.000Z',
+  },
+  {
+    id: 'user-sales-002',
+    firstName: 'Camila',
+    lastName: 'Herrera',
+    email: 'camila@salesflow.demo',
+    role: USER_ROLE.SALES,
+    isActive: true,
+    createdAt: '2026-01-01T08:00:00.000Z',
+    updatedAt: '2026-01-01T08:00:00.000Z',
+  },
+  {
+    id: 'user-sales-003',
+    firstName: 'Gabriel',
+    lastName: 'Ramírez',
+    email: 'gabriel@salesflow.demo',
+    role: USER_ROLE.SALES,
+    isActive: false,
+    createdAt: '2026-01-01T08:00:00.000Z',
+    updatedAt: '2026-06-15T10:00:00.000Z',
+  },
+]

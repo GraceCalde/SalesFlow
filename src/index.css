@@ -1,0 +1,184 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ========================================
+   SALESFLOW — PETRÓLEO & CHAMPAGNE
+   Identidad visual: Light
+======================================== */
+
+:root {
+  font-family: "Geist Variable", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Colores de marca */
+  --brand-petroleum: #203F5F;
+  --brand-petroleum-light: #2E5274;
+  --brand-champagne: #C5C9CC;
+  --brand-champagne-dark: #929DA5;
+  --brand-stone: #777C78;
+  --brand-warm-white: #F7F5EF;
+
+  /* Superficies */
+  --background: #F7F5EF;
+  --foreground: #263331;
+
+  --card: #FFFFFF;
+  --card-foreground: #263331;
+
+  --popover: #FFFFFF;
+  --popover-foreground: #263331;
+
+  /* Acciones principales */
+  --primary: #203F5F;
+  --primary-foreground: #F7F5EF;
+
+  --secondary: #EAE8E0;
+  --secondary-foreground: #354441;
+
+  /* Elementos secundarios */
+  --muted: #EFEEE8;
+  --muted-foreground: #777C78;
+
+  --accent: #E7EAEC;
+  --accent-foreground: #46535D;
+
+  --destructive: #B94C4C;
+
+  /* Bordes y controles */
+  --border: #E5E2D9;
+  --input: #E5E2D9;
+  --ring: #929DA5;
+
+  /* Gráficos */
+  --chart-1: #203F5F;
+  --chart-2: #929DA5;
+  --chart-3: #777C78;
+  --chart-4: #78918A;
+  --chart-5: #C9AFA0;
+
+  /* Forma */
+  --radius: 0.625rem;
+
+  /* Navegación lateral */
+  --sidebar: #203F5F;
+  --sidebar-foreground: #F7F5EF;
+  --sidebar-primary: #C5C9CC;
+  --sidebar-primary-foreground: #203F5F;
+  --sidebar-accent: #2E5274;
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: #365775;
+  --sidebar-ring: #C5C9CC;
+}
+
+/* ========================================
+   BASE
+======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  font-family: "Geist Variable", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--foreground);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* ========================================
+   TAILWIND THEME — SHADCN/UI
+======================================== */
+
+@theme inline {
+  --font-heading: "Geist Variable", sans-serif;
+  --font-sans: "Geist Variable", sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-destructive: var(--destructive);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* ========================================
+   ESTILOS BASE DE SHADCN/UI
+======================================== */
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  html {
+    @apply font-sans;
+  }
+}
